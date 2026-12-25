@@ -2,7 +2,9 @@
 一个不断完善的SymPy的命令行工具
 
 ## 安装方法
-`git clone https://github.com/Nand-gate392/SymPy-CLI`
+```
+git clone https://github.com/Nand-gate392/SymPy-CLI
+```
 
 ## 命令
 创建符号：
