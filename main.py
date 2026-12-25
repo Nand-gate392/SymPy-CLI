@@ -3,16 +3,17 @@ import sys
 
 if __name__=="__main__":
     while True:
-        Input=input(">>>")
-        s=Input.split()
-        cmd=s[0]
         try:
+            Input=input(">>>")
+            s=Input.split()
+            cmd=s[0]
             if cmd=="quit":
                 break
             elif cmd=="symb":
-                for i in s[1].split(','):
+                tmp=s[1].split(',')
+                for i in tmp:
                     exec("%s=Symbol(i)"%i)
-                print("symbol \"%s\" is created."%s[1])
+                print("symbol %s %s created."%(', '.join(tmp),'is' if len(tmp)<=1 else 'are'))
             elif cmd=="solve":
                 eq=s[1].split('=')
                 print(solveset(Eq(eval(eq[0]),eval(eq[1])),s[2]))
